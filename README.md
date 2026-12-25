@@ -1,8 +1,8 @@
-# CMMSE: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator
+# Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator
 
-This repository contains the numerical codes and supporting materials associated with the CMMSE article:
+This repository contains the numerical codes and supporting materials associated with the analysis of the nonlinear dynamics of the driven MD oscillator article:
 
-**“Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator.”**
+## Overview
 
 The study investigates the nonlinear dynamics of a current-carrying string subjected to a non-uniform magnetic field. The resulting mathematical model is reduced to a driven Mathieu-Duffing oscillator, whose nonlinear response is analyzed using numerical simulations and dynamical-systems tools.
 
@@ -12,10 +12,10 @@ The repository provides MATLAB codes for the numerical analysis presented in the
 
 - Numerical integration of the Mathieu-Duffing oscillator.
 - Generation of time-series data for different parameter values and initial conditions.
-- Construction of bifurcation diagrams using local extrema of the displacement time series.
+- Construction of bifurcation diagrams using local maxima of the displacement time series.
 - Time-series examples for selected excitation frequencies.
 - Phase-portrait analysis of the oscillator.
-- Frequency-domain and related numerical analyses where applicable.
+- Frequency response under thermal effects.
 
 ## Numerical Model
 
@@ -34,7 +34,8 @@ The numerical integration is performed using a fourth-order Runge-Kutta scheme.
 ```text
 code/
 ├── 01_generate_time_series_random_IC.m
-├── 02_extract_local_minima_BD.m
+├── 02_generate_global_BD.m
+├── 02_extract_local_extrema_BD.m
 ├── 03_frequency_response_amplitude_equilibrium.m
 ├── 04_time_series_examples.m
 ├── mensys.m
@@ -49,6 +50,7 @@ figures/
 ├── bifurcation_diagrams/
 ├── time_series/
 └── phase_portraits/
+└── Amplitude to frequency response & equilibrum position/
 ```
 
 ## Reproducibility
@@ -66,4 +68,5 @@ The numerical results depend on the model parameters, integration interval, nume
   - `locmin`
   - `mensys`
 ## References 
-Kurmyshev, E., & Mirza, H. R. (2026). CMMSE: Dynamics of a Current‐Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu‐Duffing Driven Oscillator. Mathematical Methods in the Applied Sciences.
+Kurmyshev, E., & Mirza, H. R. (2026). CMMSE: Dynamics of a Current‐Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu‐Duffing Driven Oscillator. Mathematical Methods in the Applied Sciences. 
+DOI: https://doi.org/10.1002/mma.70697Digital Object Identifier (DOI)
