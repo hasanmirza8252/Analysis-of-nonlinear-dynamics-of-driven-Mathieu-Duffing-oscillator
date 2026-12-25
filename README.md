@@ -69,4 +69,4 @@ The numerical results depend on the model parameters, integration interval, nume
   - `mensys`
 ## References 
 Kurmyshev, E., & Mirza, H. R. (2026). CMMSE: Dynamics of a Current‐Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu‐Duffing Driven Oscillator. Mathematical Methods in the Applied Sciences. 
-DOI: https://doi.org/10.1002/mma.70697Digital Object Identifier (DOI)
+DOI: [https://doi.org/10.1002/mma.70697Digital Object Identifier (DOI)](https://onlinelibrary.wiley.com/doi/10.1002/mma.70697)
